@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">Eligra</div>
+</div>
+
+<h1 style="text-align:center;">User Profiles</h1>
+
+<div class="form-box">
+<form action="/add_user" method="POST">
+<input type="text" name="email" placeholder="Enter Email" required>
+<button type="submit">Add User</button>
+</form>
+</div>
+
+{% for user in users %}
+<div class="card">
+<p>👤 <a href="mailto:{{ user }}">{{ user }}</a></p>
+</div>
+{% endfor %}
+
+<a href="/">⬅ Back</a>
+
+</body>
+</html>

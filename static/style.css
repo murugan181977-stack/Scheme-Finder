@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#f3e8ff; /* lavender */
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:#7b2cbf;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.menu a:hover{
+    color:#7b2cbf;
+}
+
+/* NOTIFICATION BAR */
+.notification{
+    background:#e0c3fc;
+    padding:10px;
+    text-align:center;
+    color:#4a148c;
+    font-weight:500;
+}
+
+/* HOME */
+.home{
+    text-align:center;
+    margin-top:60px;
+}
+
+.home h1{
+    font-size:42px;
+    color:#5a189a;
+}
+
+.home p{
+    color:#555;
+}
+
+/* BUTTON */
+button, .start-btn{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    background:#9d4edd;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover, .start-btn:hover{
+    background:#7b2cbf;
+    transform:scale(1.05);
+}
+
+/* FORM BOX */
+.form-box{
+    background:white;
+    padding:30px;
+    width:350px;
+    margin:30px auto;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* INPUTS */
+input, select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+    border:1px solid #d0bdf4;
+    background:#f8f3ff;
+    font-family:'Poppins', sans-serif;
+    transition:0.3s;
+}
+
+input::placeholder{
+    color:#888;
+}
+
+input:focus, select:focus{
+    outline:none;
+    border:1px solid #9d4edd;
+    background:white;
+    box-shadow:0 0 8px rgba(157, 78, 221, 0.3);
+}
+
+/* CARD */
+.card{
+    background:white;
+    margin:20px auto;
+    padding:20px;
+    width:350px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* EMAIL LINK STYLE 🔥 */
+.card a{
+    color:#7b2cbf;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.card a:hover{
+    text-decoration:underline;
+    color:#5a189a;
+}
+
+/* APPLY BUTTON */
+.card a[href^="http"]{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 12px;
+    background:#7b2cbf;
+    color:white;
+    border-radius:5px;
+}
+
+.card a[href^="http"]:hover{
+    background:#5a189a;
+}
+
+/* BACK LINK */
+a{
+    display:block;
+    margin-top:20px;
+    text-align:center;
+    color:#7b2cbf;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}

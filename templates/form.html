@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">Eligra</div>
+</div>
+
+<div class="form-box">
+
+<form action="/result" method="POST">
+
+<input type="text" name="email" placeholder="Enter Email" required>
+
+<input type="number" name="age" placeholder="Age" required>
+<input type="number" name="marks" placeholder="Marks %" required>
+<input type="number" name="income" placeholder="Income" required>
+
+<select name="state">
+<option value="tamil nadu">Tamil Nadu</option>
+<option value="kerala">Kerala</option>
+<option value="karnataka">Karnataka</option>
+<option value="delhi">Delhi</option>
+<option value="all">Other</option>
+</select>
+
+<select name="category">
+<option value="all">All</option>
+<option value="scholarship">Scholarship</option>
+<option value="laptop">Laptop</option>
+</select>
+
+<input type="text" name="search" placeholder="Search Scheme">
+
+<button type="submit">Check Eligibility</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

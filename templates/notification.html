@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Notifications</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">Eligra</div>
+</div>
+
+<h1 style="text-align:center;">Notifications</h1>
+
+{% for n in notify %}
+<div class="card">
+<p>{{ n.name }}</p>
+<p>⏳ {{ n.days_left }} days left</p>
+</div>
+{% endfor %}
+
+<a href="/">⬅ Back</a>
+
+</body>
+</html>

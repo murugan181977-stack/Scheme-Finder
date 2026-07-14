@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Results</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">Eligra</div>
+</div>
+
+<h1 style="text-align:center;">Results</h1>
+
+{% for scheme in results %}
+
+<div class="card">
+
+<h2>{{ scheme.name }}</h2>
+
+<p>Category: {{ scheme.category }}</p>
+<p>Last Date: {{ scheme.last_date }}</p>
+
+<p>⏳ {{ scheme.days_left }} days left</p>
+
+{% if scheme.eligible %}
+<p style="color:green;">✅ Eligible</p>
+<a href="{{ scheme.link }}" target="_blank">Apply</a>
+{% else %}
+<p style="color:red;">❌ Not Eligible</p>
+<ul>
+{% for r in scheme.reasons %}
+<li>{{ r }}</li>
+{% endfor %}
+</ul>
+{% endif %}
+
+</div>
+
+{% endfor %}
+
+<a href="/">⬅ Back</a>
+
+</body>
+</html>
